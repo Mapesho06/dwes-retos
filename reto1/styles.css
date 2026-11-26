@@ -1,0 +1,135 @@
+body {
+    background-color: #f4f1ea;
+    color: #3e3a32;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Caja blanca central donde va todo */
+.tarjeta {
+    background-color: #fffdf8;
+    max-width: 550px;
+    margin: 40px auto;        /* auto a los lados = centrada */
+    padding: 25px;
+    border: 1px solid #e2dccf;
+    border-radius: 10px;
+}
+
+/* Títulos y enlaces en marrón */
+h1 {
+    color: #8b6b4a;
+    font-size: 22px;
+}
+
+a {
+    color: #8b6b4a;
+}
+
+/* Barra de arriba del quiz (jugador, puntuación, salir) */
+.barra {
+    color: #7a7062;
+    font-size: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e2dccf;
+}
+
+.barra span {
+    margin-right: 20px;       /* separación entre los textos */
+}
+
+/* Texto "Pregunta X de Y" */
+.progreso {
+    color: #7a7062;
+    font-size: 14px;
+}
+
+/* Barra de progreso */
+progress {
+    width: 100%;
+}
+
+/* Mensajes de colores */
+.saludo {
+    background-color: #e8efe1;
+    color: #5f7f52;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.error {
+    background-color: #f6e6df;
+    color: #a4553a;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.nota {
+    background-color: #e8efe1;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Campo de texto del nombre */
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #e2dccf;
+    border-radius: 6px;
+    box-sizing: border-box;   /* el padding no hace la caja más ancha */
+}
+
+/* Cada opción del quiz en su propia caja */
+.opcion {
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #e2dccf;
+    border-radius: 6px;
+    cursor: pointer;          /* manita al pasar el ratón */
+}
+
+.opcion:hover {
+    background-color: #e8efe1;
+}
+
+/* Botones verdes */
+button {
+    background-color: #5f7f52;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4d6a42;   /* verde un poco más oscuro */
+}
+
+/* Resultado: aciertos en verde y fallos en terracota */
+.detalle li {
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.bien {
+    background-color: #e8efe1;
+    color: #5f7f52;
+}
+
+.mal {
+    background-color: #f6e6df;
+    color: #a4553a;
+}
